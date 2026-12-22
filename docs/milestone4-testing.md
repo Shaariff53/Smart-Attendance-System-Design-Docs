@@ -93,7 +93,7 @@ Overall Target:        ≥ 85% coverage
 
 ## 4.3 Version Control — GitHub Workflow
 
-**Repository:** https://github.com/Shaariff53/smart-attendance-system-design
+**Repository:** https://github.com/Shaariff53/Smart-Attendance-System-Design-Docs
 
 **Branch Strategy:**
 ```
