@@ -143,10 +143,10 @@ Examples:
 
 | Team Member | Role | Primary Responsibilities | Hours/Week |
 |-------------|------|-------------------------|-----------|
-| **Aliza Ibrar** (01-134242-019) | Project Manager / Backend Lead | Project planning, Gantt chart updates, risk register, Auth Service, Session Service development, milestone coordination | 15-20 hrs |
-| **Shaariff Mujtaba** (01-134242-112) | ML & Verification Engineer | Facial recognition (FaceNet/TensorFlow), Verification Service (Python/FastAPI), geo-fence algorithm, performance optimization | 15-20 hrs |
-| **Laiba Tahir** (01-134242-057) | Frontend Developer | React Native mobile app development, UX/UI design, QR scanning + camera module, web portal React components | 15-20 hrs |
-| **Mahad Malik** (01-134242-084) | QA Engineer / DevOps | Test case design/execution, CI/CD pipeline setup (GitHub Actions), Docker containerization, Reporting Service, final documentation | 15-20 hrs |
+| **Aliza Ibrar** | Project Manager / Backend Lead | Project planning, Gantt chart updates, risk register, Auth Service, Session Service development, milestone coordination | 15-20 hrs |
+| **Shaariff Mujtaba** | ML & Verification Engineer | Facial recognition (FaceNet/TensorFlow), Verification Service (Python/FastAPI), geo-fence algorithm, performance optimization | 15-20 hrs |
+| **Laiba Tahir** | Frontend Developer | React Native mobile app development, UX/UI design, QR scanning + camera module, web portal React components | 15-20 hrs |
+| **Mahad Malik** | QA Engineer / DevOps | Test case design/execution, CI/CD pipeline setup (GitHub Actions), Docker containerization, Reporting Service, final documentation | 15-20 hrs |
 
 **Weekly Meetings:**
 - **Monday 2 PM:** Sprint planning (1 hour)
